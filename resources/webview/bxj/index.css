@@ -1,0 +1,82 @@
+body {
+	background-color: transparent;
+}
+
+.hupumoyu-module-title {
+	margin: 0;
+	text-align: center;
+	padding: 5px 0;
+	/* display: flex;
+	justify-content: center; */
+	position: relative;
+	z-index: 1;
+}
+
+.hupumoyu-module-title .hupumoyu-module-type {
+	cursor: pointer;
+}
+
+.hupumoyu-module-title-btn {
+	position: absolute;
+	z-index: 2;
+	right: 0;
+	cursor: pointer;
+}
+
+.hupumoyu-module-title-btn span {
+	cursor: pointer;
+}
+
+.hupumoyu-module-list-box {
+	margin: 0 -20px 0 0;
+	padding: 0;
+	overflow: auto;
+	visibility: hidden;
+}
+
+.hupumoyu-module-list-box .hupumoyu-module-list {
+	margin: 0 10px 0 0;
+	padding: 0;
+	visibility: visible;
+}
+
+.hupumoyu-module-list-box .hupumoyu-module-list font {
+	color: var(--vscode-foreground);
+}
+
+.hupumoyu-module-list,
+.hupumoyu-module-list-box:hover,
+.hupumoyu-module-list-box:focus {
+	visibility: visible;
+}
+
+.hupumoyu-module-list-box .hupumoyu-module-list .hupumoyu-module-item {
+	margin-bottom: 4px;
+	cursor: pointer;
+	line-height: 1.4;
+}
+
+.hupumoyu-module-list .hupumoyu-module-item .hupumoyu-module-item-desc {
+	opacity: 0.6;
+	padding: 0 8px;
+}
+
+.hupumoyu-module-list .hupumoyu-module-item .hupumoyu-module-item-link {
+	vertical-align: middle;
+}
+
+.hupumoyu-module-page {
+	display: flex;
+	margin: 0;
+}
+
+.hupumoyu-module-page .hupumoyu-module-page-item {
+	text-align: center;
+	padding: 5px 0;
+}
+
+.hupumoyu-module-page .hupumoyu-module-page-item.prev,
+.hupumoyu-module-page .hupumoyu-module-page-item.next {
+	flex: 1;
+	cursor: pointer;
+}
